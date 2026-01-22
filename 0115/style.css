@@ -1,0 +1,40 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    width: 100vw;
+    height: 100vh;
+}
+#home{
+    background-color: aquamarine;
+}
+#about{
+    background-color: aqua;
+}
+#works{
+    background-color: beige;
+}
+nav{
+    background-color: #fff;
+}
+ul{
+    list-style: none;
+    display: flex;
+}
+a{
+    display: block;
+    text-decoration: none;
+    color: #000;
+    padding: 30px 190px 30px 190px;
+}
+a:hover{
+    transition: 0.3s;
+    background-color: #000;
+    color: #fff;
+}
+html {
+    scroll-behavior: smooth;
+}
